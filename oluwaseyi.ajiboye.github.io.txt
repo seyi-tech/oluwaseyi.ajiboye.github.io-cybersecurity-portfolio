@@ -1,0 +1,11 @@
+oluwaseyi.ajiboye.github.io/
+├── index.html
+├── style.css
+├── assets/
+│   ├── profile.jpg          (Your professional photo)
+│   ├── wordcloud.jpg        (Your 30-word JPG export)
+│   └── screenshots/         (Lab screenshots: wireshark.png, ad-lab.png, etc.)
+└── docs/
+    ├── resume.pdf
+    ├── cover-letter.pdf
+    └── project-report.pdf
